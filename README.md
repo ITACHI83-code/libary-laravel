@@ -1,19 +1,121 @@
-# React + Vite
+# ITACHI Library — Backend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+RESTful API for the ITACHI Library platform, powered by Laravel and MySQL.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ITACHI Library Backend provides authentication, book management, category management, favorites, and user profile functionality.
 
-## React Compiler
+## Technologies
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- PHP
+- Laravel
+- MySQL
+- Laravel Sanctum
+- REST API
+- Composer
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## Features
 
-## Expanding the Oxlint configuration
+- User registration and login
+- Token-based authentication
+- User profile management
+- Book CRUD operations
+- Book categories
+- Book search and filtering
+- Book cover image upload
+- PDF book upload
+- Favorite books
+- Admin-only book management
+- API authentication and authorization
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Requirements
+
+- PHP 8.2+
+- Composer
+- MySQL
+- Laravel-compatible web server
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_BACKEND_REPOSITORY_URL
+cd backend
+```
+
+Install dependencies:
+
+```bash
+composer install
+```
+
+Create environment file:
+
+```bash
+cp .env.example .env
+```
+
+Generate application key:
+
+```bash
+php artisan key:generate
+```
+
+## Database Configuration
+
+Configure your `.env` file:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=LibaryAPI
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Create the database in MySQL before running migrations.
+
+## Run Migrations
+
+```bash
+php artisan migrate
+```
+
+## Storage Configuration
+
+```bash
+php artisan storage:link
+```
+
+## Start Development Server
+
+```bash
+php artisan serve
+```
+
+API URL:
+
+http://127.0.0.1:8000
+
+## API
+
+The backend exposes REST API endpoints for:
+
+- Authentication
+- Books
+- Categories
+- Favorites
+- User profiles
+
+All protected endpoints require valid authentication.
+
+## Authentication
+
+Authentication is handled using Laravel Sanctum.
+
+## License
+
+MIT License.
