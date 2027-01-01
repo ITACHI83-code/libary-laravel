@@ -1,120 +1,79 @@
-# ITACHI Library — Backend
+# ITACHI Library — Frontend
 
-RESTful API for the ITACHI Library platform, powered by Laravel and MySQL.
+Modern online library platform built with React.js and Vite.
 
 ## Overview
 
-ITACHI Library Backend provides authentication, book management, category management, favorites, and user profile functionality.
+ITACHI Library is a web application where users can explore books, browse categories, save favorite books, and manage their profiles.
 
 ## Technologies
 
-- PHP
-- Laravel
-- MySQL
-- Laravel Sanctum
-- REST API
-- Composer
+- React.js
+- JavaScript (JSX)
+- Vite
+- React Router DOM
+- Axios
+- Bootstrap Icons
+- CSS
 
 ## Features
 
-- User registration and login
-- Token-based authentication
+- User authentication
+- Browse and search books
+- Browse book categories
+- Book details
+- Save favorite books
 - User profile management
-- Book CRUD operations
-- Book categories
-- Book search and filtering
-- Book cover image upload
-- PDF book upload
-- Favorite books
-- Admin-only book management
-- API authentication and authorization
-
-## Requirements
-
-- PHP 8.2+
-- Composer
-- MySQL
-- Laravel-compatible web server
+- Admin book management
+- Responsive design
+- Laravel REST API integration
 
 ## Installation
 
 Clone the repository:
 
 ```bash
-git clone YOUR_BACKEND_REPOSITORY_URL
-cd backend
+git clone YOUR_FRONTEND_REPOSITORY_URL
+cd frontend
 ```
 
 Install dependencies:
 
 ```bash
-composer install
+npm install
 ```
 
-Create environment file:
+## Environment Configuration
 
-```bash
-cp .env.example .env
-```
-
-Generate application key:
-
-```bash
-php artisan key:generate
-```
-
-## Database Configuration
-
-Configure your `.env` file:
+Create a `.env` file in the project root:
 
 ```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=LibaryAPI
-DB_USERNAME=root
-DB_PASSWORD=
+VITE_API_URL=http://127.0.0.1:8000/api
 ```
 
-Create the database in MySQL before running migrations.
+Configure the API base URL in your API configuration file.
 
-## Run Migrations
+## Run Development Server
 
 ```bash
-php artisan migrate
+npm run dev
 ```
 
-## Storage Configuration
+Open:
+
+http://localhost:5173
+
+## Production Build
 
 ```bash
-php artisan storage:link
+npm run build
 ```
 
-## Start Development Server
+## Backend
 
-```bash
-php artisan serve
-```
+This frontend requires the ITACHI Library Laravel backend.
 
-API URL:
-
-http://127.0.0.1:8000
-
-## API
-
-The backend exposes REST API endpoints for:
-
-- Authentication
-- Books
-- Categories
-- Favorites
-- User profiles
-
-All protected endpoints require valid authentication.
-
-## Authentication
-
-Authentication is handled using Laravel Sanctum.
+Make sure the backend server is running before using the application.
 
 ## License
 
